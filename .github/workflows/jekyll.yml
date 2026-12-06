@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-- uses: actions/checkout@v2
+- uses: actions/checkout@v4
 - name: Install dependencies
   run: docker run -v ${{ github.workspace }}:/srv/jekyll jekyll/builder:latest bundle install
 - name: Build the site in the jekyll/builder container
